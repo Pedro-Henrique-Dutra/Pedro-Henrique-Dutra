@@ -107,15 +107,15 @@ Busco oportunidades de estágio ou posições júnior em:
 
 ## Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pedro-Henrique-Dutra&show_icons=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Henrique-Dutra&layout=compact)
 
 ---
 
 ## Contato
 
-- LinkedIn: (adicione quando atualizar)
-- GitHub: https://github.com/SEU_USUARIO
+- LinkedIn: 
+- GitHub: https://github.com/Pedro-Henrique-Dutra
 
 > "Aprendizado contínuo, prática constante e evolução profissional."
